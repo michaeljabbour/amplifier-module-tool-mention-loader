@@ -29,6 +29,13 @@ dev = [
     "pytest-cov>=4.0.0",
 ]
 
+[dependency-groups]
+dev = [
+    "amplifier-core @ git+https://github.com/microsoft/amplifier-core@main",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
 [project.entry-points."amplifier.modules"]
 mention-loader = "amplifier_module_tool_mention_loader:mount"
 
