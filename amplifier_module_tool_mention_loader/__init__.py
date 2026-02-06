@@ -10,13 +10,13 @@ import subprocess
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from amplifier_core import ToolResult
+from amplifier_core import ModuleCoordinator, ToolResult
 
 __version__ = "1.0.0"
 __amplifier_module_type__ = "tool"
 
 
-async def mount(coordinator, config: dict):
+async def mount(coordinator: ModuleCoordinator, config: dict) -> None:
     """
     Mount function that registers the mention loader tool.
 
